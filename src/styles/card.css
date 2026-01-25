@@ -1,0 +1,24 @@
+/* Card container used across pages */
+.card {
+  /* Background and text colors from CSS variables for theme consistency */
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+
+  /* Internal spacing */
+  padding: 30px 40px;
+
+  /* Rounded corners */
+  border-radius: 12px;
+
+  /* Shadow for depth / elevation */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+
+  /* Max width so it doesn't stretch too much, but responsive */
+  max-width: 700px;
+  width: 100%;
+
+  /* Flex layout: stack children vertically with gaps */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

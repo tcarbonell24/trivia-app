@@ -1,0 +1,50 @@
+/* Navbar container */
+.navbar {
+  width: 100%;
+  background: var(--bg-surface);
+  color: var(--text-main);
+  padding: 12px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3); /* subtle shadow */
+}
+
+/* Inner content wrapper */
+.navbar-inner {
+  max-width: 1000px;
+  margin: 0 auto; /* center horizontally */
+  padding: 0 20px;
+
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center; /* vertical center */
+}
+
+/* Logo / brand */
+.navbar-logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* Container for navigation links */
+.navbar-links {
+  display: flex;
+  gap: 20px; /* spacing between links */
+}
+
+/* Individual nav link */
+.navbar-link {
+  color: var(--text-main);
+  font-weight: 500;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Hover effect */
+.navbar-link:hover {
+  color: var(--accent);
+}
+
+/* Active page link */
+.navbar-link.active {
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 2px;
+}

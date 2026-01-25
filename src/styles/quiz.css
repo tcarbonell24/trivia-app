@@ -1,0 +1,114 @@
+/* =========================
+   Page Layout
+========================= */
+.quiz-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* horizontal center */
+  padding: 40px 20px;
+  text-align: center;
+  height: auto; /* content defines height */
+}
+
+/* Meta section (counter, difficulty, progress bar) */
+.quiz-meta {
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Question counter styling */
+.quiz-counter {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Difficulty badge styling */
+.quiz-difficulty {
+  display: inline-block;
+  padding: 4px 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+/* Difficulty colors */
+.quiz-difficulty.easy { background: #4caf50; color: white; }
+.quiz-difficulty.medium { background: #ff9800; color: white; }
+.quiz-difficulty.hard { background: #f44336; color: white; }
+
+/* Progress bar background */
+.quiz-progress-bar {
+  width: 100%;
+  max-width: 500px;
+  height: 10px;
+  background: #ddd;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+/* Fill inside progress bar */
+.quiz-progress-fill {
+  height: 100%;
+  background: #2196f3;
+  transition: width 0.3s ease;
+}
+
+/* Question area */
+.quiz-question-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+.quiz-question-text {
+  margin-bottom: 15px;
+}
+
+/* Answers container */
+.quiz-answers-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Buttons container for Start / Next */
+.quiz-buttons-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* Buttons shared styles */
+.quiz-answer-btn,
+.quiz-start-btn,
+.quiz-next-btn {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  background: var(--bg-surface);
+  color: var(--text-main);
+  border-radius: 6px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+/* Hover effect for buttons */
+.quiz-answer-btn:hover,
+.quiz-start-btn:hover,
+.quiz-next-btn:hover {
+  background: var(--accent);
+  color: #222831;
+  transform: translateY(-2px);
+}
+
+/* Answer state colors */
+.quiz-answer-btn.correct { background-color: #4caf50; color: white; }
+.quiz-answer-btn.wrong { background-color: #f44336; color: white; }

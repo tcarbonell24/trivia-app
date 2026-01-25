@@ -1,0 +1,77 @@
+/* Page Layout */
+.results-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* horizontal center */
+  padding: 40px 20px;
+  text-align: center;
+  height: auto;
+}
+
+/* Titles */
+.results-title {
+  font-size: 2.8rem;
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+.results-score {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--text-main);
+}
+
+/* Results list container (scrollable if many items) */
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+  width: 100%;
+}
+
+/* Individual result card */
+.results-item {
+  padding: 10px 15px;
+  border-radius: 6px;
+  background-color: var(--bg-surface-light);
+  text-align: left;
+}
+
+/* Question text */
+.results-question { margin-bottom: 5px; font-weight: 600; }
+
+/* User answer text colors */
+.results-user-answer.correct { color: #4caf50; }
+.results-user-answer.wrong { color: #f44336; }
+
+/* Correct answer if user was wrong */
+.results-correct-answer { color: #00adb5; }
+
+/* Buttons container */
+.results-buttons-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+/* Restart Quiz button */
+.results-restart-btn {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: var(--accent);
+  color: var(--bg-main);
+  font-weight: 600;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+/* Hover effect for restart button */
+.results-restart-btn:hover {
+  background-color: #00cdd6;
+  transform: translateY(-2px);
+}
