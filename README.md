@@ -1,7 +1,10 @@
 
 # Trivia App
 
-This trivia app is a small, 3 page React project that pulls from the Open Trivia database for its questions. As of current setup, it will pull 10 random questions from their DB, shuffle the answers, and highlight correct/incorrect answers. Users must answer before allowing the continuing to the next.
+This trivia app is a small, 3 page project that pulls from the Open Trivia database for its questions. As of current setup, it will pull 10 random questions from their DB, shuffle the answers, and highlight correct/incorrect answers. Users must answer before allowing the continuing to the next.
+
+
+
 
 
 ## Features
@@ -15,7 +18,7 @@ This trivia app is a small, 3 page React project that pulls from the Open Trivia
 Clone the project
 
 ```bash
-  git clone https://github.com/tcarbonell24/trivia-app
+  git clone 
 ```
 
 Go to the project directory
@@ -36,3 +39,7 @@ Start the server
   npm run dev
 ```
 
+
+## API Reference
+
+https://opentdb.com/
