@@ -28,7 +28,7 @@ function Home() {
 
         {/* Button to navigate to the quiz page */}
         <Link to="/quiz" className="home-start-btn">
-          Start Quiz
+          Go To Quiz
         </Link>
       </div>
     </div>
